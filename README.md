@@ -18,6 +18,8 @@
 
 ---
 
+![LearnMate AI homepage and study plan preview](learnmate-preview.png)
+
 ## The idea
 
 Learning tools are often scattered across separate apps. **LearnMate brings study, practice, projects, and career preparation into one responsive workspace.** Learners choose a goal, get a practical path forward, and track the work they complete along the way.
